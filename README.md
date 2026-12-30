@@ -1,6 +1,6 @@
-# Data Cleaning with SQL
+# Customer Data Quality & Governance System
 
-Cleaning a messy customer dataset with MySQL — finding duplicates, fixing missing values and standardising inconsistent formats before analysis.
+A customer data governance system in MySQL — profiling a messy dataset, removing duplicates, fixing missing values, standardising inconsistent formats and flagging records that fail validation, so analysis runs on trusted data.
 
 > Practice / portfolio project. `messy_customers.csv` is sample data created for learning, with errors added on purpose.
 
