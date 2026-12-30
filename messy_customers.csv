@@ -1,0 +1,13 @@
+customer_id,full_name,email,phone,city,signup_date,total_orders,order_amount
+1, Ayesha Khan ,ayesha.khan@example.com,0300-1111111,lahore,2025-01-15,5,12500
+2,Ali Raza,ali.raza@example.com,0300-2222222,LAHORE,15/01/2025,3,8400
+3,Fatima Noor,fatima.noor@example.com,,Karachi ,"Jan 20, 2025",7,21900
+4,Usman Tariq,N/A,0300-4444444,Islamabad,2025-02-02,2,5600
+5,Zainab Ahmed,zainab.ahmed@example.com,0300-5555555,lahore,02/02/2025,9,31250
+6,Hassan Ali,hassan.ali@example.com,0300-6666666,Faisalabad,"Feb 10, 2025",4,9800
+7,Ayesha Khan,ayesha.khan@example.com,0300-1111111,Lahore,2025-01-15,5,12500
+8,  Maryam Aslam,maryam.aslam@example.com,0300-7777777,karachi,2025-03-01,6,17300
+9,Bilal Hussain,bilal.h@example.com,NULL,Multan,01/03/2025,1,-1500
+10,Sana Iqbal,sana.iqbal@example.com,0300-9999999,LAHORE ,"Mar 5, 2025",8,26400
+11,Ali Raza,ali.raza@example.com,0300-2222222,Lahore,15/01/2025,3,8400
+12,Omar Farooq,,0300-1212121,Rawalpindi,2025-03-12,0,0
