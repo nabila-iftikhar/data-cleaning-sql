@@ -1,0 +1,11 @@
+customer_id,full_name,email,phone,city,signup_date,total_orders,order_amount,data_quality_flag
+1,Ayesha Khan,ayesha.khan@example.com,0300-1111111,Lahore,2025-01-15,5,12500,ok
+2,Ali Raza,ali.raza@example.com,0300-2222222,Lahore,2025-01-15,3,8400,ok
+3,Fatima Noor,fatima.noor@example.com,,Karachi,2025-01-20,7,21900,missing_phone
+4,Usman Tariq,,0300-4444444,Islamabad,2025-02-02,2,5600,missing_email
+5,Zainab Ahmed,zainab.ahmed@example.com,0300-5555555,Lahore,2025-02-02,9,31250,ok
+6,Hassan Ali,hassan.ali@example.com,0300-6666666,Faisalabad,2025-02-10,4,9800,ok
+8,Maryam Aslam,maryam.aslam@example.com,0300-7777777,Karachi,2025-03-01,6,17300,ok
+9,Bilal Hussain,bilal.h@example.com,,Multan,2025-03-01,1,-1500,missing_phone;negative_amount
+10,Sana Iqbal,sana.iqbal@example.com,0300-9999999,Lahore,2025-03-05,8,26400,ok
+12,Omar Farooq,,0300-1212121,Rawalpindi,2025-03-12,0,0,missing_email;zero_amount

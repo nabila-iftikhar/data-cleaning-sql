@@ -39,3 +39,9 @@ Never clean blindly: profile first, keep the raw table untouched, clean into a n
 
 ## Author
 Nabila Iftikhar — Database & Data Analyst | Lab Instructor, Lahore, Pakistan
+
+## Files in this repository
+
+- [`messy_customers.csv`](https://github.com/nabila-iftikhar/data-cleaning-sql/blob/main/messy_customers.csv) — messy sample input (12 rows, errors on purpose)
+- [`cleaned_customers.csv`](https://github.com/nabila-iftikhar/data-cleaning-sql/blob/main/cleaned_customers.csv) — cleaned output example (10 rows after de-duplication, standardised dates/cities, quality flags)
+- [`cleaning_queries.sql`](https://github.com/nabila-iftikhar/data-cleaning-sql/blob/main/cleaning_queries.sql) — MySQL cleaning script
